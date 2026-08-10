@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">CalmSprout</string>
+
+    <!-- Onboarding: Welcome -->
+    <string name="welcome_app_name">MindfulPhone</string>
+    <string name="welcome_tagline">A calmer phone\nfor growing minds.</string>
+    <string name="welcome_get_started">Get Started</string>
 </resources>

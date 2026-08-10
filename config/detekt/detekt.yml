@@ -9,10 +9,15 @@ complexity:
     threshold: 60
   LongParameterList:
     active: true
-    threshold: 8
+    functionThreshold: 8
+    constructorThreshold: 8
   TooManyFunctions:
     active: true
-    threshold: 25
+    thresholdInFiles: 25
+    thresholdInClasses: 25
+    thresholdInInterfaces: 25
+    thresholdInObjects: 25
+    thresholdInEnums: 25
 
 naming:
   active: true
@@ -30,6 +35,8 @@ style:
     active: true
     ignoreNumbers: ['-1', '0', '1', '2', '3', '4', '8', '16', '24', '32', '64', '100', '360', '720']
     ignoreAnnotated: ['Preview']
+    ignorePropertyDeclaration: true
   UnusedPrivateMember:
     active: true
     allowedNames: '(_|ignored|expected)'
+    ignoreAnnotated: ['Preview']
