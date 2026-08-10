@@ -7,6 +7,7 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import com.calmsprout.app.ui.screens.dashboard.ParentDashboardScreen
 import com.calmsprout.app.ui.screens.onboarding.WelcomeScreen
+import com.calmsprout.app.ui.screens.onboarding.WhyMindfulPhoneScreen
 import com.calmsprout.app.ui.screens.splash.SplashScreen
 
 /**
@@ -34,6 +35,13 @@ fun CalmSproutNavGraph(
         composable(Screen.Welcome.route) {
             WelcomeScreen(
                 onGetStarted = {
+                    navController.navigate(Screen.WhyMindfulPhone.route)
+                }
+            )
+        }
+        composable(Screen.WhyMindfulPhone.route) {
+            WhyMindfulPhoneScreen(
+                onNext = {
                     navController.navigate(Screen.ParentDashboard.route) {
                         popUpTo(Screen.Welcome.route) { inclusive = true }
                     }

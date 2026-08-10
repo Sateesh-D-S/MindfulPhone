@@ -6,4 +6,15 @@
     <string name="welcome_app_name">MindfulPhone</string>
     <string name="welcome_tagline">A calmer phone\nfor growing minds.</string>
     <string name="welcome_get_started">Get Started</string>
+
+    <!-- Onboarding: Why MindfulPhone -->
+    <string name="why_title">Why MindfulPhone?</string>
+    <string name="why_subtitle">We help create healthy screen habits for kids</string>
+    <string name="why_benefit_balance">Encourages balance</string>
+    <string name="why_benefit_overuse">Reduces overuse</string>
+    <string name="why_benefit_habits">Builds healthy habits</string>
+    <string name="why_benefit_privacy">100% Offline &amp; Private</string>
+
+    <!-- Onboarding: shared -->
+    <string name="action_next">Next</string>
 </resources>
