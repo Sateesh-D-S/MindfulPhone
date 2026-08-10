@@ -1,18 +1,75 @@
-### macOS
-# Finder metadata
+# ====================================================================
+# CalmSprout .gitignore Configuration
+# ====================================================================
+
+# --------------------------------------------------------------------
+# 1. macOS System Files
+# Prevents macOS-specific system and metadata files from being tracked.
+# --------------------------------------------------------------------
 .DS_Store
-
-# Thumbnails
 ._*
-
-# Custom folder icons
-Icon
-
-# Volume root files
-.DocumentRevisions-V100
-.fseventsd
 .Spotlight-V100
-.TemporaryItems
 .Trashes
+.fseventsd
+Icon?
+.DocumentRevisions-V100
+.TemporaryItems
 .VolumeIcon.icns
 .com.apple.timemachine.donotpresent
+
+# --------------------------------------------------------------------
+# 2. Gradle Build Tool
+# Ignores Gradle cache directories and temporary execution files while
+# ensuring project-wide Gradle configurations and wrappers are shared.
+# --------------------------------------------------------------------
+.gradle/
+.gradletasknamecache
+gradle-app.setting
+# Exclude the wrapper jar from gitignore so Gradle wrapper works out-of-the-box
+!gradle-wrapper.jar
+
+# --------------------------------------------------------------------
+# 3. Android Studio / IntelliJ IDEA
+# Ignores IDE-specific configurations, caches, user preferences, and
+# workspace layouts. Important shared run configurations or settings
+# should be added manually if needed.
+# --------------------------------------------------------------------
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+capture.uid
+*.apk
+*.ap_
+
+# --------------------------------------------------------------------
+# 4. Kotlin-Specific Files
+# Ignores Kotlin compiler caches and metadata files that are generated
+# dynamically during Kotlin development.
+# --------------------------------------------------------------------
+.kotlin/
+*.kotlin_metadata
+
+# --------------------------------------------------------------------
+# 5. Build Folders & Generated Outputs
+# Ignores compiler output directories, local builds, and generated APKs/AARs.
+# --------------------------------------------------------------------
+build/
+**/build/
+bin/
+gen/
+out/
+.cxx/
+/externalNativeBuild/
+
+# --------------------------------------------------------------------
+# 6. Local Configuration & Keystores (Sensitive Information)
+# Prevents sensitive local configurations, SDK paths, keystores, and
+# developer-specific property overrides from leaking into version control.
+# --------------------------------------------------------------------
+local.properties
+*.jks
+*.keystore
+crashlytics-build.properties
+crashlytics/
