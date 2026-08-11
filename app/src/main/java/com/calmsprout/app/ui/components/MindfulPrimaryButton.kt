@@ -17,17 +17,21 @@ import com.calmsprout.app.ui.theme.SproutGreen
 fun MindfulPrimaryButton(
     text: String,
     onClick: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true
 ) {
     Button(
         onClick = onClick,
+        enabled = enabled,
         modifier = modifier
             .fillMaxWidth()
             .height(56.dp),
         shape = RoundedCornerShape(percent = 50),
         colors = ButtonDefaults.buttonColors(
             containerColor = SproutGreen,
-            contentColor = Color.White
+            contentColor = Color.White,
+            disabledContainerColor = SproutGreen.copy(alpha = 0.4f),
+            disabledContentColor = Color.White.copy(alpha = 0.8f)
         )
     ) {
         Text(

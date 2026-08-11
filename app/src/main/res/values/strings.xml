@@ -15,6 +15,43 @@
     <string name="why_benefit_habits">Builds healthy habits</string>
     <string name="why_benefit_privacy">100% Offline &amp; Private</string>
 
+    <!-- Onboarding: Create Parent PIN -->
+    <string name="create_pin_title">Create Parent PIN</string>
+    <string name="create_pin_subtitle">This PIN is used to exit\nKids Mode and change settings.</string>
+
+    <!-- Onboarding: Create Child Profile -->
+    <string name="child_profile_title">Create Child Profile</string>
+    <string name="child_profile_subtitle">Let\'s create a profile for your child.</string>
+    <string name="child_profile_name_label">Child\'s Name</string>
+    <string name="child_profile_age_label">Age</string>
+    <string name="child_profile_age_years">%1$d Years Old</string>
+
+    <!-- Onboarding: Choose Avatar -->
+    <string name="avatar_title">Choose Avatar</string>
+    <string name="avatar_subtitle">Pick an avatar for %1$s</string>
+
+    <!-- Onboarding: Select Allowed Apps -->
+    <string name="allowed_apps_title">Select Allowed Apps</string>
+    <string name="allowed_apps_subtitle">Choose the apps %1$s can use in Kids Mode.</string>
+
+    <!-- Onboarding: Almost Done (Permissions) -->
+    <string name="almost_done_title">Almost Done!</string>
+    <string name="almost_done_subtitle">We need a few permissions to\nkeep Kids Mode running smoothly.</string>
+    <string name="permission_admin_title">Device Admin</string>
+    <string name="permission_admin_desc">For screen pinning</string>
+    <string name="permission_accessibility_title">Accessibility</string>
+    <string name="permission_accessibility_desc">To manage sessions</string>
+    <string name="permission_usage_title">Usage Access</string>
+    <string name="permission_usage_desc">To track screen time</string>
+    <string name="permission_camera_title">Camera</string>
+    <string name="permission_camera_desc">To focus the kids actions</string>
+    <string name="action_grant_permissions">Grant Permissions</string>
+
+    <!-- Onboarding: All Set -->
+    <string name="all_set_title">All Set! 🎉</string>
+    <string name="all_set_subtitle">You are ready to start\nMindfulPhone.</string>
+    <string name="action_go_to_dashboard">Go to Dashboard</string>
+
     <!-- Onboarding: shared -->
     <string name="action_next">Next</string>
 </resources>
