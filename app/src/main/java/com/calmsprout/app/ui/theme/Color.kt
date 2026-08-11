@@ -7,6 +7,12 @@ val SproutGreen = Color(0xFF4CAF50)
 val SproutDarkGreen = Color(0xFF2E7D32)
 val EarthBrown = Color(0xFF795548)
 
+// Dashboard accent surfaces
+val DashboardCream = Color(0xFFF3EEDD)
+val OnDashboardCream = Color(0xFF3A3527)
+val DashboardAmber = Color(0xFFF6E4B8)
+val OnDashboardAmber = Color(0xFF4A3B14)
+
 // Material 3 Light Palette
 val LightPrimary = Color(0xFF2E6C47)
 val LightOnPrimary = Color(0xFFFFFFFF)

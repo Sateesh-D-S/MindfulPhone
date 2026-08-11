@@ -11,7 +11,8 @@ import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import com.calmsprout.app.ui.screens.dashboard.ParentDashboardScreen
+import com.calmsprout.app.ui.screens.dashboard.MainScaffold
+import com.calmsprout.app.ui.screens.kidsmode.KidsModeHomeScreen
 import com.calmsprout.app.ui.screens.onboarding.AllSetScreen
 import com.calmsprout.app.ui.screens.onboarding.AlmostDoneScreen
 import com.calmsprout.app.ui.screens.onboarding.ChooseAvatarScreen
@@ -21,6 +22,8 @@ import com.calmsprout.app.ui.screens.onboarding.SelectAllowedAppsScreen
 import com.calmsprout.app.ui.screens.onboarding.WelcomeScreen
 import com.calmsprout.app.ui.screens.onboarding.WhyMindfulPhoneScreen
 import com.calmsprout.app.ui.screens.splash.SplashScreen
+
+private const val PARENT_NAME = "Devaki"
 
 /**
  * Root Navigation Graph setting up the screens and their transitions.
@@ -36,6 +39,7 @@ fun CalmSproutNavGraph(
     var childName by remember { mutableStateOf("") }
     var childAge by remember { mutableIntStateOf(0) }
     var childAvatarRes by remember { mutableIntStateOf(0) }
+    var kidsModeChildName by remember { mutableStateOf("") }
 
     NavHost(
         navController = navController,
@@ -52,9 +56,11 @@ fun CalmSproutNavGraph(
             },
             onAvatarChosen = { avatarRes -> childAvatarRes = avatarRes }
         )
-        composable(Screen.ParentDashboard.route) {
-            ParentDashboardScreen()
-        }
+        mainDestinations(
+            navController = navController,
+            kidsModeChildName = { kidsModeChildName },
+            onLaunchKidsMode = { name -> kidsModeChildName = name }
+        )
     }
 }
 
@@ -134,6 +140,32 @@ private fun NavGraphBuilder.profileSetupDestinations(
             onGoToDashboard = {
                 navController.navigate(Screen.ParentDashboard.route) {
                     popUpTo(Screen.Welcome.route) { inclusive = true }
+                }
+            }
+        )
+    }
+}
+
+private fun NavGraphBuilder.mainDestinations(
+    navController: NavHostController,
+    kidsModeChildName: () -> String,
+    onLaunchKidsMode: (name: String) -> Unit
+) {
+    composable(Screen.ParentDashboard.route) {
+        MainScaffold(
+            parentName = PARENT_NAME,
+            onLaunchKidsMode = { child ->
+                onLaunchKidsMode(child.name)
+                navController.navigate(Screen.KidsModeHome.route)
+            }
+        )
+    }
+    composable(Screen.KidsModeHome.route) {
+        KidsModeHomeScreen(
+            childName = kidsModeChildName(),
+            onParentAreaClick = {
+                navController.navigate(Screen.ParentDashboard.route) {
+                    popUpTo(Screen.ParentDashboard.route) { inclusive = true }
                 }
             }
         )

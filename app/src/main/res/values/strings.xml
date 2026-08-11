@@ -54,4 +54,44 @@
 
     <!-- Onboarding: shared -->
     <string name="action_next">Next</string>
+
+    <!-- Main: Parent Dashboard -->
+    <string name="dashboard_greeting">Good Morning.</string>
+    <string name="dashboard_child_status_active">Active</string>
+    <string name="dashboard_screen_time_title">Today\'s Screen Time</string>
+    <string name="dashboard_screen_time_of_limit">of %1$s</string>
+    <string name="dashboard_balance_title">Today\'s Balance</string>
+    <string name="dashboard_balance_message">Great Balance! 🌱</string>
+    <string name="dashboard_balance_encouragement">Keep it up!</string>
+
+    <!-- Main: Session Overview -->
+    <string name="session_overview_period_today">Today</string>
+    <string name="session_overview_total_title">Total Screen Time</string>
+    <string name="session_overview_of_limit">of %1$s limit</string>
+    <string name="session_overview_top_apps">Top Apps</string>
+
+    <!-- Main: Children -->
+    <string name="children_title">Children</string>
+    <string name="children_age_years">%1$d Years Old</string>
+
+    <!-- Main: Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_kids">Kids</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Main: Settings (placeholder) -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_coming_soon">Settings will appear here in a future milestone.</string>
+
+    <!-- Kids Mode Home -->
+    <string name="kids_home_greeting">Hi %1$s! 👋</string>
+    <string name="kids_home_subtitle">Welcome to your Mindful Garden</string>
+    <string name="kids_home_app_youtube">Youtube for kids</string>
+    <string name="kids_home_app_drawing">Drawing App</string>
+    <string name="kids_home_app_tictactoe">Tic Tac Toe</string>
+    <string name="kids_home_app_food">Foods Game</string>
+    <string name="kids_home_app_audio">Audio for Kids</string>
+    <string name="kids_home_app_alphabets">Learn Alphabets</string>
+    <string name="kids_home_parent_area">Parent Area</string>
 </resources>

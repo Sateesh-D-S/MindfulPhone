@@ -14,4 +14,5 @@ sealed class Screen(val route: String) {
     data object AlmostDone : Screen("almost_done")
     data object AllSet : Screen("all_set")
     data object ParentDashboard : Screen("parent_dashboard")
+    data object KidsModeHome : Screen("kids_mode_home")
 }
